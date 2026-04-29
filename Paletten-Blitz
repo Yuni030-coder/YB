@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine Website</title>
+    <style>
+        /* Einfaches Design-Setup */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: #333;
+            background-color: #f4f4f9;
+        }
+
+        /* Navigation */
+        header {
+            background: #2c3e50;
+            color: #ffffff;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        /* Hauptbereich */
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: #fff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        h1 { color: #2c3e50; }
+        
+        .button {
+            display: inline-block;
+            background: #3498db;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .button:hover { background: #2980b9; }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Willkommen auf meiner Seite</h2>
+    </header>
+
+    <div class="container">
+        <h1>Hallo Welt!</h1>
+        <p>Dies ist eine einfache, responsive Homepage, die auf einer einzigen Seite basiert. Du kannst diesen Text ganz einfach bearbeiten und deine eigenen Inhalte hinzufügen.</p>
+        
+        <h3>Über mich</h3>
+        <p>Hier könntest du eine kurze Beschreibung über dich oder dein Projekt einfügen. Alles bleibt übersichtlich und direkt auf einen Blick erreichbar.</p>
+        
+        <a href="mailto:beispiel@mail.de" class="button">Kontakt aufnehmen</a>
+    </div>
+
+    <footer>
+        &copy; 2026 - Erstellt mit ein bisschen KI-Magie.
+    </footer>
+
+</body>
+</html>
